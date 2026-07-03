@@ -40,6 +40,7 @@ Reference:
 
 ```text
 docs/platform-build-plan.md           # Weeks 2+ build plan: API, dashboard, 3D
+docs/cloud-deployment-requirements.md # requirements for moving the system online
 docs/self-hosted-qfieldcloud-sandbox-plan.md # sandbox plan for future self-hosted QFieldCloud PoC
 docs/self-hosted-qfieldcloud-sandbox-evidence.md # evidence from the local sandbox boot
 docs/live-verification-evidence.md    # what was verified live on 2026-07-03
