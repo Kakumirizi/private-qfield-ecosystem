@@ -1,0 +1,82 @@
+# Python / backend
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node / dashboard
+node_modules/
+dist/
+build/
+.vite/
+.next/
+coverage/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.pg_service.conf
+pg_service.conf
+service_account*.json
+credentials*.json
+secrets*/
+
+# Databases, dumps, backups, generated GIS packages
+*.dump
+*.backup
+*.bak
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.gpkg
+*.qgz
+*.qgs~
+*.swmz
+*.zip
+*.7z
+*.rar
+
+# Photos, media, field evidence exports
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.heic
+*.mp4
+*.mov
+DCIM/
+Media/
+photos/
+attachments/
+
+# Docker / local sandbox artifacts
+docker_data.vhdx
+*.vhdx
+qfieldcloud-sandbox/
+QFieldCloud/
+tmp/
+postgres_data/
+rustfs_data/
+media_volume/
+static_volume/
+
+# Local tool noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+logs/
+
+# Keep empty work folders if marker files are added later
+!.gitkeep
