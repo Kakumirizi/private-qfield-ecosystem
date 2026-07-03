@@ -217,3 +217,47 @@ repository.
 The GitHub repo should become the public/private engineering memory of the
 system. Docker data, field photos, QField packages, and live database content
 remain local or in controlled operational storage.
+
+## Publication Evidence
+
+Status: initial repository baseline pushed on 2026-07-04.
+
+Remote:
+
+```text
+https://github.com/Kakumirizi/private-qfield-ecosystem.git
+```
+
+Branch:
+
+```text
+main
+```
+
+Baseline commit:
+
+```text
+dc31e15 Initial private QField ecosystem planning docs
+```
+
+Published scope:
+
+- repository README
+- publishing policy and ignore rules
+- planning, architecture, QField/QFieldCloud, sandbox, verification, and critique docs
+- sanitized schema/specification files
+- empty placeholder folders for future backend, dashboard, QGIS project, and QField package source
+
+Confirmed exclusions:
+
+- Docker images, containers, volumes, and Docker Desktop VHDX data
+- upstream `QFieldCloud` clone
+- `.env` files, certificates, tokens, and credentials
+- real project photos, GeoPackages, QGIS/QField packages, ZIPs, and production database dumps
+- MinIO/PostgreSQL runtime data
+
+Pre-push evidence:
+
+- curated project folder size was approximately `156 KB`
+- risky file-type scan returned no staged GeoPackages, QGIS/QField packages, photos, ZIPs, dumps, VHDX files, `.env` files, or upstream `QFieldCloud` source
+- credential-pattern scan found only the audit command documented in this file, not an actual secret assignment
